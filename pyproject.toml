@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rest2art"
+version = "0.1.0"
+description = "Articulated Object Reconstruction from Rest-State Observation"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+dependencies = []  # pinned in environment.yml, installed --no-deps
+
+[project.scripts]
+rest2art = "rest2art.main:main"
+
+[tool.setuptools.packages.find]
+include = ["rest2art*"]
+
+[tool.setuptools.package-data]
+rest2art = ["configs/*.yaml"]

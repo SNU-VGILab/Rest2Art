@@ -1,0 +1,37 @@
+# Ready-made mesh input (scan or image-to-3D); renders the views downstream needs.
+#   python -m rest2art.main --mesh path/to/object.glb --out outputs/obj
+
+_target_: rest2art.pipeline.Rest2ArtPipeline
+ckpt_root: ${env:CKPT_ROOT,./ckpt}
+device: cuda
+use_cache: true
+
+stages:
+  - _target_: rest2art.stages.mesh.asset.AssetMeshStage
+    obj_type: general
+    total_frames: 12
+    image_size: 800
+    fov_deg: 35.5
+    target_extent: 1.2
+    # input mesh axes; pipeline is z-up / front -y. Objaverse & most image-to-3D: up_axis: y, front_axis: x
+    up_axis: z
+    front_axis: "-y"
+    yaw_deg: 0.0
+    normalize: true
+  - _target_: rest2art.stages.raster.MeshRasterizationStage
+  - _target_: rest2art.stages.corefine.stage.CoRefinementStage
+    debug: false
+    config:
+      _target_: rest2art.stages.corefine.CorefineConfig
+  - _target_: rest2art.stages.segmentation.stage.MeshSegmentationStage
+    debug: false
+    config:
+      _target_: rest2art.stages.segmentation.SegmentationConfig
+  - _target_: rest2art.stages.articulation.video.overlay_stage.PartOverlayStage
+  - _target_: rest2art.stages.articulation.video.prompt_stage.ArticulationPromptStage
+  - _target_: rest2art.stages.articulation.video.gen.VideoGenStage
+    num_seeds: 2
+  - _target_: rest2art.stages.articulation.tracking.stage.PartTrackingStage
+  - _target_: rest2art.stages.articulation.joints.stage.JointEstimationStage
+  - _target_: rest2art.stages.completion.stage.MeshCompletionStage
+  - _target_: rest2art.stages.urdf.UrdfExportStage

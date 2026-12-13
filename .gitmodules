@@ -1,0 +1,12 @@
+[submodule "submodules/sam3"]
+	path = submodules/sam3
+	ignore = untracked
+	url = https://github.com/facebookresearch/sam3
+[submodule "submodules/co-tracker"]
+	path = submodules/co-tracker
+	ignore = untracked
+	url = https://github.com/facebookresearch/co-tracker
+[submodule "submodules/2d-gaussian-splatting"]
+	path = submodules/2d-gaussian-splatting
+	ignore = untracked
+	url = https://github.com/da-eun07/2d-gaussian-splatting.git

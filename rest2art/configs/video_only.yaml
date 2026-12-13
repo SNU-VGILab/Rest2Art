@@ -1,0 +1,10 @@
+# Video synthesis only: rest-state image + prompt -> articulated-motion videos.
+
+_target_: rest2art.pipeline.Rest2ArtPipeline
+ckpt_root: ${env:CKPT_ROOT,./ckpt}
+device: cuda
+use_cache: true
+
+stages:
+  - _target_: rest2art.stages.articulation.video.gen.VideoGenStage
+    num_seeds: 2

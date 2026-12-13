@@ -1,0 +1,15 @@
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+ckpt/
+outputs/
+
+# build artifacts from `pip install -e .`
+*.egg-info/
+build/
+dist/
+
+# editable-install artifacts inside submodules
+submodules/**/*.egg-info/
+submodules/**/__pycache__/

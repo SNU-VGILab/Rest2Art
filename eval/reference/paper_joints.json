@@ -1,0 +1,402 @@
+{
+ "hssd": {
+  "armoire_06764d11dcec69878cc762c36482be5ef2865443": {
+   "num_gt": 2,
+   "type_accuracy": 0.0,
+   "mean_axis_angle_deg": null,
+   "mean_axis_origin_dist": null
+  },
+  "armoire_12001de4686bf2e4b9c721c93b35a424dd48249f": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 22.53184012554693,
+   "mean_axis_origin_dist": 0.06235572411904642
+  },
+  "armoire_24f8284e4bdef4397e5b12dc4f2b74a137d63dbb": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 1.7964067993031023,
+   "mean_axis_origin_dist": 0.10911014448927808
+  },
+  "armoire_69340d8678701e72f39cc01890da1b8af3fd603d": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 12.628747182845466,
+   "mean_axis_origin_dist": 0.1437103014594268
+  },
+  "armoire_a88c710a0b90706398a0fd7a9d73123338d04354": {
+   "num_gt": 2,
+   "type_accuracy": 0.0,
+   "mean_axis_angle_deg": null,
+   "mean_axis_origin_dist": null
+  },
+  "bookcase_17a8f7c040254439fe8771f66f1c526c71d24904": {
+   "num_gt": 6,
+   "type_accuracy": 0.5,
+   "mean_axis_angle_deg": 6.891280242205077,
+   "mean_axis_origin_dist": 0.10068740967570541
+  },
+  "chest_of_drawers_09a0a4a031e33e738214b812f71dd838232df54c": {
+   "num_gt": 8,
+   "type_accuracy": 0.625,
+   "mean_axis_angle_deg": 6.1815573214700095,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_11808e4bfc4534caf787fa15ba07bc2cbee95fdd": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 3.932083997643732,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_1c0bbc026e76c09885dc5c6f156a6c3dec605d10": {
+   "num_gt": 5,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 3.0789512083207633,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_4c067979055ae739365d340a1699036be5c136c7": {
+   "num_gt": 10,
+   "type_accuracy": 0.6,
+   "mean_axis_angle_deg": 9.585943060186365,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_609530b858465d9795ac43ba435fdd5f12d95956": {
+   "num_gt": 6,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 3.3365022604541785,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_652403bb9a0b199ebdebe538a44bc897eab624f6": {
+   "num_gt": 6,
+   "type_accuracy": 0.6666666666666666,
+   "mean_axis_angle_deg": 8.395961586773222,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_831e2cff446337af8791038161c7d32d96726b20": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 5.87694960262179,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_848c2cc9428329445b3de7dc982469c583b16c1d": {
+   "num_gt": 4,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 0.9051544920961476,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_93767fc355a1afbfff79d54a25204069e0543d2b": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 5.263797248686758,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_d621c3a39d9291f0943531204d68e705633986c9": {
+   "num_gt": 7,
+   "type_accuracy": 0.8571428571428571,
+   "mean_axis_angle_deg": 5.109541799673145,
+   "mean_axis_origin_dist": null
+  },
+  "chest_of_drawers_d96b2b9537c7c721d5a79b375aefbfacecd04f65": {
+   "num_gt": 2,
+   "type_accuracy": 0.5,
+   "mean_axis_angle_deg": 2.46687434402986,
+   "mean_axis_origin_dist": null
+  },
+  "desk_01be253cbfd14b947e9dbe09d0b1959e97d72122": {
+   "num_gt": 5,
+   "type_accuracy": 0.6,
+   "mean_axis_angle_deg": 31.182785064087167,
+   "mean_axis_origin_dist": 1.796851957304453
+  },
+  "desk_03f226dd0e012925a8674564c4de19cb786c9a88": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 30.83188248910787,
+   "mean_axis_origin_dist": 2.963416549763061
+  },
+  "desk_128ed2ced9a101aa0d131fd224012fd52198003f": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 3.267850668215898,
+   "mean_axis_origin_dist": null
+  },
+  "desk_319c007ee7d07ca84c797a512ad4a98c9abc42da": {
+   "num_gt": 7,
+   "type_accuracy": 0.5714285714285714,
+   "mean_axis_angle_deg": 26.376059814278417,
+   "mean_axis_origin_dist": null
+  },
+  "desk_3a12fb2ab85d734b4b11bc6f541be9961e7ecd23": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 7.560670024689033,
+   "mean_axis_origin_dist": null
+  },
+  "desk_429de8a53ddf94a47ec553147dc8603b803be056": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 6.322516837585636,
+   "mean_axis_origin_dist": null
+  },
+  "desk_561105c73bf76152a2b32e4f55f80db6a25ac0d4": {
+   "num_gt": 9,
+   "type_accuracy": 0.1111111111111111,
+   "mean_axis_angle_deg": 0.44189087342030375,
+   "mean_axis_origin_dist": null
+  },
+  "desk_6d264e3023b940b0b1d31b77e04d0c845853c1f0": {
+   "num_gt": 8,
+   "type_accuracy": 0.625,
+   "mean_axis_angle_deg": 4.495223915675387,
+   "mean_axis_origin_dist": null
+  },
+  "desk_7489bcf3f226d315b4627bc442422f44f9eff092": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 5.888361732364703,
+   "mean_axis_origin_dist": null
+  },
+  "desk_b1c0fc607c063010c4b9300c955a0e3e5f7001fc": {
+   "num_gt": 6,
+   "type_accuracy": 0.6666666666666666,
+   "mean_axis_angle_deg": 11.962992230936825,
+   "mean_axis_origin_dist": null
+  },
+  "desk_d7cec0e53dadbc4291064708c84e3614b79ac3c9": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 7.571836257049922,
+   "mean_axis_origin_dist": null
+  },
+  "hanging_cabinet_3432a71596b6cd7e944b6f19cf6d713fe17fc8bd": {
+   "num_gt": 2,
+   "type_accuracy": 0.0,
+   "mean_axis_angle_deg": null,
+   "mean_axis_origin_dist": null
+  },
+  "hanging_cabinet_4468c13bc98184bcc403027164ede52b178e5d20": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 46.53519481999497,
+   "mean_axis_origin_dist": 0.15234040279303757
+  },
+  "hanging_cabinet_644c2d1505103189b6ae49f5a58b97ed41202149": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 43.20015109370358,
+   "mean_axis_origin_dist": 0.1679453782364576
+  },
+  "hanging_cabinet_bb966a4f853df29b8b37b89e157aed4eb3936aec": {
+   "num_gt": 1,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 2.1660208192195998,
+   "mean_axis_origin_dist": 0.2456486078009249
+  },
+  "kitchen_cabinet_0c42ee5b635c8acdb6bf235ff9420d742a16fd30": {
+   "num_gt": 3,
+   "type_accuracy": 0.3333333333333333,
+   "mean_axis_angle_deg": 1.9998966718355176,
+   "mean_axis_origin_dist": 0.09079342985104347
+  },
+  "kitchen_cabinet_10444a1165c1745f960eb6183d24dd05b60e781f": {
+   "num_gt": 5,
+   "type_accuracy": 0.0,
+   "mean_axis_angle_deg": null,
+   "mean_axis_origin_dist": null
+  },
+  "kitchen_cabinet_1a570da5ae0c4d1d51c94be81d7248f155a0dcef": {
+   "num_gt": 3,
+   "type_accuracy": 0.6666666666666666,
+   "mean_axis_angle_deg": 4.404819085094391,
+   "mean_axis_origin_dist": 0.8219950104221606
+  },
+  "nightstand_037f34132f162235d80ce46f67c4fa2238d94da0": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 9.426764822678257,
+   "mean_axis_origin_dist": null
+  },
+  "nightstand_0dfabed4818c34cbaa5ef41a3bcaf89177744b2c": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 6.004216500783954,
+   "mean_axis_origin_dist": null
+  },
+  "nightstand_1fa3dec03ab0afb0749373b2c8da8bf77c92e271": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 3.1945084769712535,
+   "mean_axis_origin_dist": null
+  },
+  "nightstand_xxxx54c93c4fxabe2x463exafd8xcae01106dc7d": {
+   "num_gt": 1,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 0.7540835427538962,
+   "mean_axis_origin_dist": null
+  },
+  "oven_197a447eb68ba32ab44c50948b3af1e63048e174": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 1.423229911216855,
+   "mean_axis_origin_dist": 0.10670545635507488
+  },
+  "oven_c1bdae17057dfa88d5e3894433642030fd66c7d6": {
+   "num_gt": 2,
+   "type_accuracy": 0.5,
+   "mean_axis_angle_deg": 5.838653411895382,
+   "mean_axis_origin_dist": 2.3078569055326845
+  },
+  "oven_ef32e2cd6dd99d883f627e238f55ad0766240d44": {
+   "num_gt": 3,
+   "type_accuracy": 0.6666666666666666,
+   "mean_axis_angle_deg": 22.85623226348759,
+   "mean_axis_origin_dist": 0.12292300743467992
+  },
+  "refrigerator_1c33bd447d70d4d22116c434d912f1fae78e02b7": {
+   "num_gt": 2,
+   "type_accuracy": 0.5,
+   "mean_axis_angle_deg": 4.212970016925003,
+   "mean_axis_origin_dist": 2.899739441509428
+  },
+  "refrigerator_1c7874f93ca418d7edebd150a7422095fd76897a": {
+   "num_gt": 4,
+   "type_accuracy": 0.75,
+   "mean_axis_angle_deg": 18.485609032031164,
+   "mean_axis_origin_dist": 2.0680209303422052
+  },
+  "sink_cabinet_112dc87e26450400941c6eaff60866bc19badc64": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 30.559513649858673,
+   "mean_axis_origin_dist": 0.062199581634176396
+  },
+  "sink_cabinet_56dc6fc7669736b5fd6a85d1b14a01d029beff59": {
+   "num_gt": 3,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 4.444192312831414,
+   "mean_axis_origin_dist": null
+  },
+  "sink_cabinet_6219ef05f4a7b56419749e45a45143df8af44495": {
+   "num_gt": 2,
+   "type_accuracy": 0.0,
+   "mean_axis_angle_deg": null,
+   "mean_axis_origin_dist": null
+  },
+  "sink_cabinet_f637f110fbed653b7983d9fc6a6d53795b384461": {
+   "num_gt": 4,
+   "type_accuracy": 0.5,
+   "mean_axis_angle_deg": 46.37788774325618,
+   "mean_axis_origin_dist": 1.862048172207064
+  },
+  "tv_stand_1aebe7d2500bfbcb0c6ec787a98a2b3701099ed7": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 5.9229569949286525,
+   "mean_axis_origin_dist": null
+  },
+  "tv_stand_63b7d75b724e079aab99030084f0eae1b43b7498": {
+   "num_gt": 5,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 19.0708132321426,
+   "mean_axis_origin_dist": 0.09282848851622987
+  }
+ },
+ "abo": {
+  "armoire_B07GFDZVYY": {
+   "num_gt": 1,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 3.174094478868546,
+   "mean_axis_origin_dist": 0.12264565379385675
+  },
+  "armoire_B07GFSJ69T": {
+   "num_gt": 2,
+   "type_accuracy": 0.0,
+   "mean_axis_angle_deg": null,
+   "mean_axis_origin_dist": null
+  },
+  "armoire_B07GFW9GFX": {
+   "num_gt": 6,
+   "type_accuracy": 0.5,
+   "mean_axis_angle_deg": 14.915345291439401,
+   "mean_axis_origin_dist": 0.6608332869383915
+  },
+  "armoire_B07H8PS4FZ": {
+   "num_gt": 5,
+   "type_accuracy": 0.2,
+   "mean_axis_angle_deg": 2.9919826394386115,
+   "mean_axis_origin_dist": 0.07216110685532273
+  },
+  "armoire_B07H8V49M2": {
+   "num_gt": 4,
+   "type_accuracy": 0.75,
+   "mean_axis_angle_deg": 7.865238124462345,
+   "mean_axis_origin_dist": 0.1183785061595164
+  },
+  "cabinet_B07D42T6CX": {
+   "num_gt": 4,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 2.2880606178007117,
+   "mean_axis_origin_dist": null
+  },
+  "cabinet_B07MGL8651": {
+   "num_gt": 3,
+   "type_accuracy": 0.6666666666666666,
+   "mean_axis_angle_deg": 3.911092979118151,
+   "mean_axis_origin_dist": 0.05043284958002128
+  },
+  "cabinet_B07QD6V13M": {
+   "num_gt": 4,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 3.6698658544376066,
+   "mean_axis_origin_dist": 0.15420583772032403
+  },
+  "hanging_cabinet_B07B8NBQQP": {
+   "num_gt": 1,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 1.2425500405155951,
+   "mean_axis_origin_dist": null
+  },
+  "nightstand_B072ZMHBKQ": {
+   "num_gt": 1,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 2.919639199871978,
+   "mean_axis_origin_dist": null
+  },
+  "table_B075Z93NHP": {
+   "num_gt": 7,
+   "type_accuracy": 0.8571428571428571,
+   "mean_axis_angle_deg": 4.120830218526593,
+   "mean_axis_origin_dist": null
+  },
+  "table_B075Z93NKX": {
+   "num_gt": 5,
+   "type_accuracy": 0.8,
+   "mean_axis_angle_deg": 6.192644535638104,
+   "mean_axis_origin_dist": null
+  },
+  "table_B075Z96KQL": {
+   "num_gt": 3,
+   "type_accuracy": 0.6666666666666666,
+   "mean_axis_angle_deg": 3.365363277190929,
+   "mean_axis_origin_dist": null
+  },
+  "table_B07JXXR83F": {
+   "num_gt": 2,
+   "type_accuracy": 1.0,
+   "mean_axis_angle_deg": 1.742888499716969,
+   "mean_axis_origin_dist": null
+  },
+  "table_B07K6RNQDH": {
+   "num_gt": 2,
+   "type_accuracy": 0.5,
+   "mean_axis_angle_deg": 6.762410279741402,
+   "mean_axis_origin_dist": null
+  },
+  "table_B082YNHQLX": {
+   "num_gt": 5,
+   "type_accuracy": 0.8,
+   "mean_axis_angle_deg": 6.4833764363073785,
+   "mean_axis_origin_dist": null
+  }
+ }
+}

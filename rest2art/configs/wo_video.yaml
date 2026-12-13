@@ -1,0 +1,29 @@
+# Full multi-view pipeline WITHOUT video synthesis: loads pre-generated videos
+
+_target_: rest2art.pipeline.Rest2ArtPipeline
+ckpt_root: ${env:CKPT_ROOT,./ckpt}
+device: cuda
+use_cache: true
+
+stages:
+  - _target_: rest2art.stages.mesh.gaussian_splat.GaussianSplattingMeshStage
+    gs_root: ${env:REST2ART_2DGS_ROOT,submodules/2d-gaussian-splatting}
+    obj_type: furniture
+    total_frames: 12
+  - _target_: rest2art.stages.raster.MeshRasterizationStage
+  - _target_: rest2art.stages.corefine.stage.CoRefinementStage
+    debug: false
+    config:
+      _target_: rest2art.stages.corefine.CorefineConfig
+  - _target_: rest2art.stages.segmentation.stage.MeshSegmentationStage
+    debug: false
+    config:
+      _target_: rest2art.stages.segmentation.SegmentationConfig
+  - _target_: rest2art.stages.articulation.video.load.VideoLoadStage
+    # {scene_id} is filled per scene; override the base dir with $VIDEO_DIR
+    video_dir: "${env:VIDEO_DIR,data/videos}/{scene_id}"
+    pattern: "*.mp4"
+  - _target_: rest2art.stages.articulation.tracking.stage.PartTrackingStage
+  - _target_: rest2art.stages.articulation.joints.stage.JointEstimationStage
+  - _target_: rest2art.stages.completion.stage.MeshCompletionStage
+  - _target_: rest2art.stages.urdf.UrdfExportStage
